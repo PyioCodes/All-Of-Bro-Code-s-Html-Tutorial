@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced HTML (jus a lil)</title>
+</head>
+<body>
+<p id="furry">
+    <a target="_blank" href="https://wikipedia.org/wiki/Furry_fandom">
+    <button style="background-color: deeppink;border-radius: 5px;" >wanna click me? :3</button>
+    </a>
+</p>
+
+<p>
+    <button onclick="nofurry()">no. click me instead</button>
+</p>
+
+<!--action is for like file.php or .python? maybe idk lol-->
+<!--also if you use things like password and email (there are pretty cool ones lol) for the type of inputs it gonna be that idk if i explained it well
+you can also write required like i did and max char lenght or vice versa with min and max i thing lol-->
+<form action="" method="post">
+    <label for="input-box">This is a label!</label>
+    <input required type="text" id="input-box" name="input-box-name" placeholder="This is a place holder!">
+    <br>
+    <input type="reset">
+    <br>
+    <input type="submit">
+
+</form>
+
+
+
+
+<script>
+    function nofurry(){
+        document.getElementById("furry").innerHTML = "good.";
+    }
+</script>
+</body>
+</html>
